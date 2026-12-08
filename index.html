@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#160d1b">
+  <title>A Little Nutcracker Surprise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <main class="theatre">
+    <div class="curtain curtain-left"></div>
+    <div class="curtain curtain-right"></div>
+    <div class="gold-frame" aria-hidden="true"></div>
+
+    <section class="intro" id="intro">
+      <p class="eyebrow">A LITTLE SURPRISE</p>
+      <h1>For the star<br><em>of the show</em></h1>
+      <p class="intro-copy">A little good-luck charm for your Nutcracker performance.</p>
+      <button class="open-button" id="openButton">Open your surprise <span>✦</span></button>
+      <p class="tiny-note">Curtain up, it's your moment.</p>
+    </section>
+
+    <section class="reveal hidden" id="reveal" aria-live="polite">
+      <p class="stage-label">THE NUTCRACKER • SOLDIER NO. 4</p>
+      <div class="stage">
+        <div class="spotlight"></div>
+        <div class="star star-one">✦</div>
+        <div class="star star-two">✧</div>
+        <div class="star star-three">✦</div>
+        <div class="soldier-wrap" id="soldier">
+          <svg class="soldier" viewBox="0 0 260 390" role="img" aria-label="A cheerful girl Nutcracker toy soldier number four with flowing medium-long hair and decorative toy props">
+            <defs>
+              <linearGradient id="red" x1="0" x2="1"><stop stop-color="#7d1022"/><stop offset=".5" stop-color="#c72c3c"/><stop offset="1" stop-color="#76101e"/></linearGradient>
+              <linearGradient id="gold" x1="0" x2="1"><stop stop-color="#9b6420"/><stop offset=".5" stop-color="#ffe29a"/><stop offset="1" stop-color="#a66b24"/></linearGradient>
+              <linearGradient id="blue" x1="0" x2="1"><stop stop-color="#102b57"/><stop offset=".5" stop-color="#315a91"/><stop offset="1" stop-color="#102448"/></linearGradient>
+            </defs>
+            <!-- decorative ceremonial sword, kept visibly toy-like -->
+            <g transform="rotate(12 218 180)">
+              <path d="M219 86 Q232 137 220 190 Q207 137 219 86Z" fill="#d9e5ee" stroke="#fff2c5" stroke-width="2"/>
+              <path d="M205 188 Q220 178 235 190 L232 198 Q220 192 208 199Z" fill="url(#gold)" stroke="#6d431b" stroke-width="2"/>
+              <rect x="216" y="196" width="8" height="42" rx="4" fill="#7b2b22" stroke="#f0c56f" stroke-width="2"/>
+              <circle cx="220" cy="241" r="7" fill="url(#gold)" stroke="#71451d" stroke-width="2"/>
+            </g>
+            <!-- decorative toy rifle across shoulder -->
+            <g transform="rotate(-20 75 125)">
+              <rect x="16" y="105" width="125" height="12" rx="5" fill="#7b4a2a" stroke="#e2bd79" stroke-width="2"/>
+              <rect x="91" y="100" width="82" height="6" rx="3" fill="#d8dce1" stroke="#fff1c4" stroke-width="1.5"/>
+              <rect x="28" y="116" width="27" height="18" rx="5" fill="#9a242d" stroke="#f2c56d" stroke-width="2"/>
+              <circle cx="153" cy="103" r="4" fill="#f2c56d"/>
+              <path d="M73 117 L82 135 L94 135 L88 117" fill="#b37a3d" stroke="#e8c47e" stroke-width="2"/>
+              <circle cx="61" cy="111" r="3" fill="#f7d98c"/>
+            </g>
+            <!-- legs and boots -->
+            <path d="M101 279 L96 337 L83 355 L122 355 L130 337 L132 281Z" fill="#172c4c" stroke="#0a1428" stroke-width="3"/>
+            <path d="M143 279 L147 337 L137 355 L177 355 L181 339 L172 279Z" fill="#172c4c" stroke="#0a1428" stroke-width="3"/>
+            <path d="M82 347 Q102 339 124 350 L128 371 L73 371 Q70 358 82 347Z" fill="#32151b" stroke="#e1b75e" stroke-width="3"/>
+            <path d="M139 348 Q158 339 179 349 L191 370 L135 370Z" fill="#32151b" stroke="#e1b75e" stroke-width="3"/>
+            <path d="M82 360 H119 M145 360 H181" stroke="#e7c06f" stroke-width="4"/>
+            <!-- body -->
+            <path d="M91 151 Q129 137 167 151 L180 274 Q132 294 83 274Z" fill="url(#red)" stroke="#54101a" stroke-width="4"/>
+            <path d="M102 157 L130 177 L157 157 L165 270 L94 270Z" fill="url(#blue)" stroke="#e4bd6c" stroke-width="3"/>
+            <path d="M128 174 V269" stroke="#f3d17c" stroke-width="5"/>
+            <g fill="#f7d987" stroke="#75461d" stroke-width="1.5">
+              <circle cx="114" cy="190" r="5"/><circle cx="145" cy="190" r="5"/>
+              <circle cx="114" cy="214" r="5"/><circle cx="145" cy="214" r="5"/>
+              <circle cx="114" cy="238" r="5"/><circle cx="145" cy="238" r="5"/>
+            </g>
+            <path d="M91 165 L68 188 L80 222 L99 215 L108 178Z" fill="url(#red)" stroke="#5d1420" stroke-width="3"/>
+            <path d="M166 165 L188 188 L176 222 L158 215 L151 178Z" fill="url(#red)" stroke="#5d1420" stroke-width="3"/>
+            <path d="M67 188 L83 193 M175 193 L190 188" stroke="#f2d18a" stroke-width="5"/>
+            <path d="M81 267 Q131 281 181 267 L176 285 Q131 300 86 285Z" fill="url(#gold)" stroke="#6d431b" stroke-width="2"/>
+            <rect x="119" y="273" width="25" height="17" rx="3" fill="#8b1c2c" stroke="#ffe09a" stroke-width="2"/>
+            <text x="131.5" y="286" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffe9ae">4</text>
+            <!-- flowing medium-long hair behind the face -->
+            <path d="M91 65 Q73 76 77 112 Q69 145 82 181 Q89 199 101 188 L108 143 L153 143 L160 188 Q174 201 183 180 Q195 145 183 111 Q187 76 169 65Z"
+                  fill="#5a281d" stroke="#32141a" stroke-width="3"/>
+            <path d="M86 91 Q77 126 91 164 M177 90 Q188 126 174 164"
+                  fill="none" stroke="#a85b32" stroke-width="5" stroke-linecap="round"/>
+            <path d="M96 77 Q88 116 99 157 M167 77 Q175 116 164 157"
+                  fill="none" stroke="#d08a4e" stroke-width="3" stroke-linecap="round"/>
+            <!-- neck and face -->
+            <rect x="116" y="133" width="30" height="30" rx="8" fill="#efbd91" stroke="#6b3c2b" stroke-width="2"/>
+            <rect x="86" y="65" width="90" height="83" rx="18" fill="#efbd91" stroke="#6b3c2b" stroke-width="3"/>
+            <path d="M91 105 Q130 120 171 105 L171 132 Q130 151 91 132Z" fill="#efbd91"/>
+            <path d="M100 102 Q130 111 158 102" stroke="#3a1719" stroke-width="6" fill="none"/>
+            <path d="M105 90 Q111 84 118 90 M144 90 Q151 84 157 90" stroke="#3a211d" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <circle cx="111" cy="93" r="4.5" fill="#211a1a"/><circle cx="151" cy="93" r="4.5" fill="#211a1a"/>
+            <path d="M106 88 L101 83 M113 86 L111 80 M149 86 L151 80 M156 88 L161 83" stroke="#3a211d" stroke-width="2" stroke-linecap="round"/>
+            <path d="M112 119 Q130 130 151 118" fill="none" stroke="#a33a48" stroke-width="4" stroke-linecap="round"/>
+            <path d="M125 106 Q130 110 135 106" stroke="#c17b58" stroke-width="2.5" fill="none"/>
+            <!-- soft curls framing her face -->
+            <path d="M88 72 Q73 91 88 111 Q77 128 91 151" fill="none" stroke="#6b3022" stroke-width="8" stroke-linecap="round"/>
+            <path d="M174 72 Q189 91 174 111 Q185 128 171 151" fill="none" stroke="#6b3022" stroke-width="8" stroke-linecap="round"/>
+            <!-- hat -->
+            <path d="M80 70 L89 27 Q130 10 173 27 L183 70Z" fill="url(#red)" stroke="#5d101e" stroke-width="4"/>
+            <path d="M85 63 Q131 75 178 63 L181 78 Q131 91 82 78Z" fill="url(#gold)" stroke="#6e481d" stroke-width="2"/>
+            <path d="M95 28 Q131 14 167 28" stroke="#f4d88e" stroke-width="5" fill="none"/>
+            <rect x="121" y="27" width="19" height="29" rx="3" fill="#17345e" stroke="#f2d18a" stroke-width="2"/>
+            <circle cx="130" cy="41" r="5" fill="#f3d38a"/>
+            <path d="M130 9 L130 0 M126 4 L130 0 L134 4" stroke="#f1d28a" stroke-width="3" fill="none"/>
+            <!-- epaulettes -->
+            <path d="M88 153 Q99 142 111 151 L108 164 L88 164Z M150 151 Q163 142 174 153 L174 164 L153 164Z" fill="url(#gold)" stroke="#71491e" stroke-width="2"/>
+            <path d="M94 159 L87 178 M101 159 L98 178 M160 159 L163 178 M168 159 L175 178" stroke="#f2d48a" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="stage-floor"></div>
+      </div>
+      <div class="message-card">
+        <div class="ornament">✦ ❄ ✦</div>
+        <p class="message">I believe in you, you are gonna do amazing in nutcracker</p>
+        <p class="signature">Your biggest supporter</p>
+      </div>
+      <button class="replay-button" id="replayButton">Watch the magic again ↻</button>
+    </section>
+    <footer>WITH A LITTLE HOLIDAY MAGIC <span>✧</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
